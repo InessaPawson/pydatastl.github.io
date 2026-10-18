@@ -38,5 +38,13 @@
       "Manish Nadendla is a security researcher and software developer with a background in computer science from the University of Texas at Dallas. His work spans penetration testing, vulnerability research, artificial intelligence, and software security, with a focus on identifying security vulnerabilities and exploring AI-driven approaches. He has experience in security research, full-stack development, and teaching computer science. As Online Chair, he is passionate about fostering collaboration, connecting students and industry professionals, and building a community where individuals can share knowledge, explore emerging technologies, and grow together."
     ],
     "photo": "/assets/images/organizers/manish.jpeg"
+  },
+  {
+    "name": "Abhijeet Malviya",
+    "position": "Online Chair",
+    "description": [
+      "Abhijeet Malviya is an AI/ML engineer, cybersecurity researcher, and open-source contributor with over four years of experience developing intelligent systems, scalable software, and secure AI applications. He is currently pursuing a Master’s degree in Computer Science at the University of Nevada, Las Vegas (UNLV), where his research focuses on machine unlearning, retrieval-augmented generation (RAG) security, and adversarial attacks on AI systems. His work spans large language models, AI security, and applied machine learning, and he is passionate about advancing trustworthy AI, building practical security solutions, and contributing to the open-source community."
+    ],
+    "photo": "/assets/images/organizers/abhijeet.jpeg"
   }
 ]
