@@ -50,6 +50,10 @@ layout: default
           {% for item in event.agenda %}<li>{{ item | escape }}</li>{% endfor %}
         </ul>
       {% endif %}
+      {% if event.guide_url %}
+        <h2>Contribution guide</h2>
+        <p>Joining the hands-on session? <a href="{{ event.guide_url | relative_url }}">Read the NumPy sprint guide</a> for PR review steps and a link to open bug reports.</p>
+      {% endif %}
       <p class="cta-row">
         {% if event.rsvp_url %}<a class="button" href="{{ event.rsvp_url }}" target="_blank" rel="noopener noreferrer">View on Meetup</a>{% endif %}
         {% if event.youtube_url %}<a class="button primary" href="{{ event.youtube_url }}" target="_blank" rel="noopener noreferrer">Open on YouTube</a>{% endif %}

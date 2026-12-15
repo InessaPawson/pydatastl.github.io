@@ -15,7 +15,7 @@
       "Talk + Q&A",
       "Wrap-up"
     ],
-  "photo_directory": "/assets/images/meetups/quantumvsclassicalrandomness"
+    "photo_directory": "/assets/images/meetups/quantumvsclassicalrandomness"
   },
   {
     "title": "The Hidden Power of Synthetic Data: Teaching Models What Real Data Can’t",
@@ -48,7 +48,7 @@
       "Meet & Greet, networking, introductions",
       "Talk + Q&A",
       "Wrap-up"
-    ], 
+    ],
     "photo_directory": "/assets/images/meetups/debunking"
   },
   {
@@ -101,9 +101,9 @@
       "Meet & Greet, networking, introductions",
       "Talk + Q&A",
       "Wrap-up"
-    ], 
+    ],
     "photo_directory": "/assets/images/meetups/howmuchenergydoprunedllmsactuallysave",
-        "speakers": [
+    "speakers": [
       {
         "name": "Pranav Reddy Danda",
         "photo": "/assets/images/speakers/pranav.jpeg",
@@ -112,7 +112,6 @@
         ],
         "social": {
           "linkedin": "https://www.linkedin.com/in/pranav-reddy-danda"
-
         }
       }
     ]
@@ -147,7 +146,6 @@
           "linkedin": "linkedin.com/in/agemawat",
           "youtube": "youtube.com/@AdvityaGemawat",
           "github": "github.com/advitya17"
-
         }
       }
     ]
@@ -174,7 +172,7 @@
           "Kevin Lai is a Software Developer for Xcellent Technology Solutions and an organizer for PySTL."
         ]
       }
-    ] 
+    ]
   },
   {
     "title": "The AI Security Paradox: Asymmetric Threats and the Future of Defense",
@@ -205,7 +203,7 @@
           "Ammar Alim is the Manager of DevSecOps at Adobe, where he leads a team building solutions that help engineering teams address security issues more efficiently, focusing on seamless integration between application security and DevOps processes. Previously, he was Cloud Security Engineer Manager at Frame.io and Lead Cloud Security Engineer at ActBlue Technical Services, where he built the cloud security function from scratch and implemented controls to detect and prevent nation-state attacks. Ammar is also passionate about helping people from non-technical backgrounds enter the cybersecurity field. Outside work, he enjoys the outdoors and staying fit."
         ]
       }
-    ] 
+    ]
   },
   {
     "title": "Accelerating Enterprise Modernization with Agentic AI: Inside AWS Transform",
@@ -271,6 +269,24 @@
           "linkedin": "https://www.linkedin.com/in/cassieartman/"
         }
       }
+    ]
+  },
+  {
+    "title": "ACM / IEEE / PyData – Holiday Open Source Coding Session",
+    "date": "2026-12-19",
+    "time": "10:00 AM",
+    "end_time": "5:00 PM",
+    "location": "TechArtista CWE, 4818 Washington Ave, St. Louis, MO 63108",
+    "description": [
+      "Join ACM, IEEE, and PyData St. Louis for a holiday open-source working session. The PyData table will focus on reviewing NumPy pull requests and helping contributors move their work forward.",
+      "We will also walk through NumPy’s contribution guide and explore open issues labeled “00 - Bug” in the NumPy issue tracker. Bring a laptop and GitHub account if you want to participate hands-on; newcomers are welcome."
+    ],
+    "rsvp_url": "https://www.meetup.com/pydata-st-louis/events/317774833/",
+    "guide_url": "/guides/numpy-pr-review-sprint/",
+    "agenda": [
+      "10:00 AM – Welcome and choose a NumPy review or bug issue",
+      "Work together on PR reviews and issue investigation",
+      "5:00 PM – Session ends"
     ]
   }
 ]
