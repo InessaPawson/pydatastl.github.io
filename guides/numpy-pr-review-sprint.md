@@ -8,7 +8,7 @@ permalink: /guides/numpy-pr-review-sprint/
   <p class="eyebrow">Contribution guide</p>
   <h1>NumPy triage and PR review sprint</h1>
   <p class="lede">A starting point for the <a href="/meetups/acm-ieee-pydata-holiday-open-source-coding-session/">December 19 holiday open-source coding session</a>.</p>
-  <p class="lede"><a href=https://hackmd.io/@inessapawson/rJ8E87NbXx>Sprint tracker</a> - add your contributions throughout the day.</p>
+  <p class="lede"><a href="https://hackmd.io/@inessapawson/rJ8E87NbXx">Sprint tracker</a> - add your contributions throughout the day.</p>
 </section>
 
 <section class="meetups-section event-detail-copy" markdown="1">
