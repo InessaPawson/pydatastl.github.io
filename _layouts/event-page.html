@@ -50,7 +50,13 @@ layout: default
           {% for item in event.agenda %}<li>{{ item | escape }}</li>{% endfor %}
         </ul>
       {% endif %}
-      {% if event.guide_url %}
+      {% if event.guides and event.guides.size > 0 %}
+        <h2>{% if event.guides.size == 1 %}Contribution guide{% else %}Contribution guides{% endif %}</h2>
+        <p>Joining the hands-on session? Pick a track:</p>
+        <ul>
+          {% for guide in event.guides %}<li><a href="{{ guide.url | relative_url }}">{{ guide.title | escape }}</a>{% if guide.blurb %}: {{ guide.blurb | escape }}{% endif %}</li>{% endfor %}
+        </ul>
+      {% elsif event.guide_url %}
         <h2>Contribution guide</h2>
         <p>Joining the hands-on session? <a href="{{ event.guide_url | relative_url }}">Read the NumPy sprint guide</a> for PR review steps and a link to open bug reports.</p>
       {% endif %}

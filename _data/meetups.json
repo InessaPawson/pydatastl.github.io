@@ -283,6 +283,18 @@
     ],
     "rsvp_url": "https://www.meetup.com/pydata-st-louis/events/317774833/",
     "guide_url": "/guides/numpy-pr-review-sprint/",
+    "guides": [
+      {
+        "title": "NumPy PR Review Sprint Guide",
+        "url": "/guides/numpy-pr-review-sprint/",
+        "blurb": "review open NumPy pull requests and investigate open bug reports"
+      },
+      {
+        "title": "hn-research Sprint Guide (ax-ray & ax-registry)",
+        "url": "/guides/hnresearch-sprint/",
+        "blurb": "pick up hackathon issues in two MCP security and adoption projects"
+      }
+    ],
     "agenda": [
       "10:00 AM – Welcome and choose a NumPy review or bug issue",
       "Work together on PR reviews and issue investigation",
