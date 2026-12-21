@@ -278,16 +278,15 @@
     "end_time": "5:00 PM",
     "location": "TechArtista CWE, 4818 Washington Ave, St. Louis, MO 63108",
     "description": [
-      "Join ACM, IEEE, and PyData St. Louis for a holiday open-source working session. The PyData table will focus on reviewing NumPy pull requests and helping contributors move their work forward.",
-      "We will also walk through NumPy’s contribution guide and explore open issues labeled “00 - Bug” in the NumPy issue tracker. Bring a laptop and GitHub account if you want to participate hands-on; newcomers are welcome."
+      "Join ACM, IEEE, and PyData St. Louis for a holiday open-source working session. The PyData table will focus on NumPy triaging issues and reviewing pull requests to help reduce the project’s maintenance load. Bring a laptop if you want to participate. Newcomers are welcome."
     ],
     "rsvp_url": "https://www.meetup.com/pydata-st-louis/events/317774833/",
     "guide_url": "/guides/numpy-pr-review-sprint/",
     "guides": [
       {
-        "title": "NumPy PR Review Sprint Guide",
+        "title": "NumPy Triage and PR Review Sprint Guide",
         "url": "/guides/numpy-pr-review-sprint/",
-        "blurb": "review open NumPy pull requests and investigate open bug reports"
+        "blurb": "Review pull requests, triage issues, contribute fixes to NumPy."
       },
       {
         "title": "hn-research Sprint Guide (ax-ray & ax-registry)",
@@ -296,9 +295,9 @@
       }
     ],
     "agenda": [
-      "10:00 AM – Welcome and choose a NumPy review or bug issue",
-      "Work together on PR reviews and issue investigation",
-      "5:00 PM – Session ends"
+      "10:00 AM – Welcome, introductions, NumPy development environment setup",
+      "- PR review, issue triage, work on selected issues. Feel free to pair up.",
+      "5:00 PM – End of the sprint. Share-out and coordination of follow-up contributions."
     ]
   }
 ]
